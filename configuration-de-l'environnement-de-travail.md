@@ -15,4 +15,5 @@ Dans ce lien vous trouverez l'installation de **Node.js** https://nodejs.org/en/
 ## Installation de npm
 Pour cette installation il suffira d'entrer la commande _**npm install -g npm**_ dans l'**invité de commande** afin d'installer la version **11.52**
 
+### Preuve de la bonne installation.
 <img width="329" height="114" alt="preuve__installation" src="https://github.com/user-attachments/assets/0d4357d9-b279-4ffc-bf9c-c1fb5b18bb63" />
