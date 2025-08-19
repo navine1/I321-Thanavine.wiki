@@ -1,4 +1,3 @@
-# configuration de l'environnement de travail
 
 ## Installation de Git
 Rendez-vous sur ce site https://git-scm.com/ pour installer la dernière version de **Git**.
