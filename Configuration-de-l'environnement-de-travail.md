@@ -15,6 +15,14 @@ Dans ce lien vous trouverez l'installation de **Node.js** https://nodejs.org/en/
 Pour cette installation il suffira d'entrer la commande _**npm install -g npm**_ dans l'**invité de commande** afin d'installer la version **11.52**.
 
 ### Preuve de la bonne installation.
-<img width="329" height="114" alt="preuve__installation" src="https://github.com/user-attachments/assets/0d4357d9-b279-4ffc-bf9c-c1fb5b18bb63" />
+U:\>node -v
 
-<img width="324" height="53" alt="preuve_git" src="https://github.com/user-attachments/assets/a81b57d7-a37b-4342-8d25-a83676f480c7" />
+v22.18.0
+
+U:\>npm -v
+
+11.5.2
+
+U:\>git --version
+
+git version 2.50.1.windows.1
